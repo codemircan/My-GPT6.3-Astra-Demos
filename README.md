@@ -9,3 +9,11 @@ This is my collection of experiments built with GPT-6.3 Astra. Each demo lives i
 A browser-based stealth game set in a procedurally generated western town. Switch between three outlaws, recover the missing land deeds, and slip past the patrols to reach Red Ranch.
 
 **[How to play](./dust-and-deception/README.md)** · [Source code](./dust-and-deception/index.html)
+
+## 02 · [Riviera Rush](./riviera-rush/)
+
+[![A red sports car racing along the waterfront on Coastal Circuit](./riviera-rush/preview.jpg)](./riviera-rush/)
+
+Race seven rivals through a seaside town, mountain bends and open countryside. Pick a car in the garage, drift through corners and save your nitro for the straights.
+
+**[Play now](https://riviera-rush.vercel.app/)** · [How to play](./riviera-rush/README.md) · [Source code](./riviera-rush/src/)
