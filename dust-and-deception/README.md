@@ -1,5 +1,7 @@
 # Dust and Deception
 
+**[Play Dust and Deception in your browser](https://dust-and-deception.vercel.app/)**
+
 **Copper Ridge, 1887.** Three land deeds have gone missing. One is outside the saloon, one is at the western mine, and the last is at the eastern railway station. Recover all three in any order, then reach Red Ranch across the creek.
 
 ![Dust and Deception gameplay in Copper Ridge](./preview.jpg)
